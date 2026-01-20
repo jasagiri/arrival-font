@@ -1,0 +1,45 @@
+# Nim build artifacts
+nimcache/
+nimblecache/
+htmldocs/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Nim compiler artifacts
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Test artifacts
+testresults/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Build output
+build/
+dist/
+
+# Dependencies (managed by nimble)
+# Note: nimble packages are usually installed globally
+
+# Temporary files
+*.tmp
+*.bak
