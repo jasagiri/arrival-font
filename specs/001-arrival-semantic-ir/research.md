@@ -302,3 +302,32 @@ proc mapASIRToVisual*(doc: ASIRDocument): VisualMapping =
 2. Implement core graph module first (US1 dependency)
 3. Parallel development of SDF primitives
 4. Integration testing for observation flow
+
+---
+
+## Appendix: Arrival Film Language Design Research
+
+For detailed research on the original Heptapod B language design from the film "Arrival" (2016), see:
+
+**[docs/research/arrival-language-design.md](../../docs/research/arrival-language-design.md)**
+
+### Key Insights Applied to ASIR
+
+| Arrival Principle | ASIR Implementation |
+|-------------------|---------------------|
+| **Non-linear structure** | Graph with typed edges (no inherent direction) |
+| **Semasiography** | MeaningField → Observation (meaning-first) |
+| **Circular form** | SDFField with smooth primitives |
+| **Visual grammar** | Property-to-visual mapping rules |
+| **Time-free writing** | Time as ObserverLens parameter |
+| **Thickness = urgency** | `intent.strength` → visual stability |
+| **12-part segmentation** | Graph modularity with typed edges |
+
+### Wolfram Collaboration Reference
+
+The Wolfram team's approach to analyzing logograms informed our design:
+
+1. **Pattern detection**: Graph structure enables relationship analysis
+2. **Redundancy identification**: Typed edges create predictable patterns
+3. **Real-time analysis**: Observation pipeline supports live transformation
+4. **Compositional semantics**: Graph composition mirrors logogram components
