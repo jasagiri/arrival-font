@@ -279,9 +279,9 @@ Core infrastructure required by multiple user stories.
 
 ### Release
 
-- [ ] [T920] [P7] Tag v0.0.1 release `git tag`
-- [ ] [T921] [P7] Publish release to GitHub `gh release`
-- [ ] [T922] [P7] Verify nimble package installation `nimble install`
+- [x] [T920] [P7] Tag v0.0.1 release `git tag v0.0.1`
+- [x] [T921] [P7] Publish release to GitHub `gh release create v0.0.1` → https://github.com/jasagiri/arrival-font/releases/tag/v0.0.1
+- [x] [T922] [P7] Verify nimble package installation `nimble install` ✓
 
 ---
 
